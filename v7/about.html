@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>About · Renaissance Capital Management</title>
+  <meta name="description" content="Renaissance Capital Management is a New York holding company: a collective of partners who share a single standard, and who own businesses for the long term.">
+
+  <!-- Type from mood board 01: Baskervville (a free Baskerville) for headlines,
+       Helvetica Neue for everything else (built into Apple devices; Arial elsewhere) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@300,400,500&display=swap" rel="stylesheet">
+  <!-- tab icon and the card shown when the link is shared (iMessage, Slack, LinkedIn) -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#0a2436">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Renaissance Capital Management">
+  <meta property="og:description" content="Partners in the pursuit of excellence. A New York holding company with long-term capital and no exit in mind.">
+  <meta property="og:image" content="https://tmd2-lang.github.io/renaissance-preview/v7/assets/share-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css?v=300">
+  <!-- before anything draws: skip the opening for a return visit in this tab or for reduced motion,
+       and tell the stylesheet the motion script is coming (headlines wait to be split into lines) -->
+  <script>
+    (function () {
+      var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var seen = false;
+      try { seen = sessionStorage.getItem("rcm-intro") === "1"; } catch (error) {}
+      if (calm || seen) document.documentElement.classList.add("no-intro");
+      if (!calm) document.documentElement.classList.add("js-motion");
+    })();
+  </script>
+
+</head>
+<body class="about-page">
+
+  <!-- ============ NAV: same as the home page; links reach this page's sections, or back home ============ -->
+  <nav class="nav" aria-label="Main">
+    <a class="nav__logo" href="index.html" aria-label="Renaissance Capital Management home">
+      <svg class="logo" viewBox="19.5 2 1363 725.5" aria-hidden="true"><use href="assets/logo.svg?v=2#logo" /></svg>
+    </a>
+
+    <p class="nav__folio" aria-hidden="true"><span class="nav__folio-num">&sect; I</span><span class="nav__folio-of">of VII</span><span class="nav__folio-name">Overview</span></p>
+
+    <div class="topnav">
+      <a class="topnav__link" href="index.html">Home</a>
+      <a class="topnav__link" href="#overview">Overview</a>
+      <a class="topnav__link" href="#philosophy">Philosophy</a>
+      <a class="topnav__link" href="#stewardship">Stewardship</a>
+      <a class="topnav__link" href="#partners">Partners</a>
+      <a class="topnav__link" href="strategy.html">Strategy</a>
+      <a class="topnav__link topnav__link--contact" href="index.html#contact">Contact</a>
+      <button class="topnav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="topnav__menu-wide">Index</span><span class="topnav__menu-narrow">Menu</span></button>
+    </div>
+  </nav>
+
+  <!-- ============ MENU: this page's contents, then the way back to the rest of the site ============ -->
+  <div class="menu paper" id="menu" aria-hidden="true" data-lenis-prevent>
+    <div class="menu__head">
+      <p class="menu__kicker">Renaissance Capital Management</p>
+      <p class="menu__label">Contents &middot; About</p>
+      <button class="menu__close" type="button" aria-label="Close menu">Close <span class="plus plus--x" aria-hidden="true"></span></button>
+    </div>
+    <div class="menu__body">
+      <nav aria-label="Contents">
+        <ol class="toc">
+          <li><a class="toc__row" href="#overview" data-preview="assets/letter-r-600.webp"><span class="toc__num">&sect; I</span><span class="toc__title">Overview</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">Who we are</span></a></li>
+          <li><a class="toc__row" href="#philosophy" data-preview="assets/stats-bg-1280.webp"><span class="toc__num">&sect; II</span><span class="toc__title">Philosophy</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">What guides every decision</span></a></li>
+          <li><a class="toc__row" href="#stewardship" data-preview="assets/deals/deal-5.webp"><span class="toc__num">&sect; III</span><span class="toc__title">Stewardship</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">What we keep after the close</span></a></li>
+          <li><a class="toc__row" href="#approach" data-preview="assets/deals/deal-3.webp"><span class="toc__num">&sect; IV</span><span class="toc__title">Approach</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">A holding company, not a fund</span></a></li>
+          <li><a class="toc__row" href="#partners" data-preview="assets/team/allen.webp"><span class="toc__num">&sect; V</span><span class="toc__title">The Partners</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">Investment, operating and legal experience</span></a></li>
+          <li><a class="toc__row" href="index.html" data-preview="assets/cta-bg-960.webp"><span class="toc__num">Home</span><span class="toc__title">Home</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">Back to the home page</span></a></li>
+          <li><a class="toc__row" href="strategy.html" data-preview="assets/deals/deal-2.webp"><span class="toc__num">&rarr;</span><span class="toc__title">Strategy</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">How we invest</span></a></li>
+          <li><a class="toc__row" href="index.html#criteria" data-preview="assets/deals/deal-4.webp"><span class="toc__num">&rarr;</span><span class="toc__title">Criteria</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">What we look for</span></a></li>
+          <li><a class="toc__row" href="index.html#contact" data-preview="assets/deals/deal-1.webp"><span class="toc__num">&rarr;</span><span class="toc__title">Contact</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">Start a conversation</span></a></li>
+        </ol>
+      </nav>
+      <figure class="menu__preview" aria-hidden="true">
+        <img class="menu__preview-img" src="assets/letter-r-600.webp" alt="">
+        <figcaption class="menu__preview-cap">&sect; I &middot; Overview</figcaption>
+      </figure>
+    </div>
+    <div class="menu__foot">
+      <p>New York, NY 10018</p>
+      <p><a class="pen" href="mailto:info@renaissancecapitalmanagement.com">info@renaissancecapitalmanagement.com</a></p>
+      <p>LinkedIn: tbd</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ TOP: a dark band over a still of the R, the page's name and one line ============ -->
+    <section class="page-hero" id="top">
+      <img class="section-bg" src="assets/letter-r.webp" srcset="assets/letter-r-600.webp 600w, assets/letter-r.webp 900w" sizes="100vw" alt="" width="900" height="1200">
+      <div class="page-hero__inner">
+        <p class="eyebrow eyebrow--light">About the firm</p>
+        <h1 class="page-hero__title" data-split data-hero-title>A single <span class="tone">standard.</span></h1>
+        <p class="page-hero__sub frost" data-hero-side>Renaissance Capital Management is a New York holding company. We partner with founders of exemplary businesses, and we own them for the long term.</p>
+      </div>
+    </section>
+
+    <!-- ============ I. OVERVIEW: who we are, then the plain facts set like a ledger ============ -->
+    <section class="overview paper" id="overview" data-folio="I" data-folio-name="Overview">
+      <div class="runhead" aria-hidden="true"><span>Renaissance Capital Management</span><span>About</span><span class="runhead__folio">&sect; I</span></div>
+      <h2 class="word-title" data-split>Overview.</h2>
+      <div class="overview__text">
+        <p class="overview__lead">Renaissance is a collective of partners who share a single standard: the pursuit of excellence in all endeavors.</p>
+        <p>We bring that same standard to our partnerships, aligning with founders of exemplary businesses to help unlock value in the next phase of their growth.</p>
+      </div>
+      <dl class="facts">
+        <div class="facts__item"><dt>Based</dt><dd>New York</dd></div>
+        <div class="facts__item"><dt>Structure</dt><dd>Holding company</dd></div>
+        <div class="facts__item"><dt>Horizon</dt><dd>Long term, no exit date</dd></div>
+        <div class="facts__item"><dt>Founded</dt><dd><span class="stamp">tbd</span></dd></div>
+        <div class="facts__item"><dt>Focus</dt><dd><span class="stamp">tbd</span></dd></div>
+      </dl>
+    </section>
+
+    <!-- ============ II. PHILOSOPHY: the values in one line, then a promise to each kind of partner, on glass ============ -->
+    <!-- DRAFT COPY: the values line and the three promises are new wording for the partners to review -->
+    <section class="philosophy" id="philosophy" data-folio="II" data-folio-name="Philosophy">
+      <div class="runhead runhead--light" aria-hidden="true"><span>Renaissance Capital Management</span><span>About</span><span class="runhead__folio">&sect; II</span></div>
+      <img class="section-bg" src="assets/stats-bg.webp" srcset="assets/stats-bg-1280.webp 1280w, assets/stats-bg.webp 2560w" sizes="100vw" alt="" width="2560" height="1440" loading="lazy">
+      <h2 class="word-title word-title--light" data-split>Philosophy.</h2>
+      <p class="philosophy__values" data-split>Patience, partnership, judgment and discretion.</p>
+      <p class="philosophy__intro">Every decision starts from the same question: what is best for the business over the long run?</p>
+      <div class="promises">
+        <article class="promise frost">
+          <p class="promise__to">To founders and owners</p>
+          <p class="promise__text">A long-term owner who keeps what you built intact, and partners who help with operations, finance and legal work long after the close.</p>
+        </article>
+        <article class="promise frost">
+          <p class="promise__to">To brokers and advisors</p>
+          <p class="promise__text">Plain answers on fit, early. A confidential process, and a buyer who closes with care.</p>
+        </article>
+        <article class="promise frost">
+          <p class="promise__to">To investors</p>
+          <p class="promise__text">A long horizon and a disciplined, owner-operator approach to every business we hold. How we work with investors: tbd.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ III. STEWARDSHIP: what ownership with no clock means after the close ============ -->
+    <!-- DRAFT COPY: the headline and the four commitments are new wording for the partners to review -->
+    <section class="stewardship paper paper--deep" id="stewardship" data-folio="III" data-folio-name="Stewardship">
+      <div class="runhead" aria-hidden="true"><span>Renaissance Capital Management</span><span>About</span><span class="runhead__folio">&sect; III</span></div>
+      <h2 class="word-title" data-split>Stewardship.</h2>
+      <div class="stewardship__text">
+        <p class="stewardship__line" data-split>Owners of <span class="tone">things that last.</span></p>
+        <p>As a holding company, we invest for the long term, with no exit pressures and no clock running. That patience lets us make the decision that&rsquo;s best for the business, every time, not the one a fund timeline demands.</p>
+      </div>
+      <ol class="pledges">
+        <li class="pledge"><span class="pledge__num" aria-hidden="true">I</span><h3 class="pledge__name">Your name stays</h3><p class="pledge__text">The business keeps the name and the reputation you built.</p></li>
+        <li class="pledge"><span class="pledge__num" aria-hidden="true">II</span><h3 class="pledge__name">Your team is kept, and backed</h3><p class="pledge__text">We invest in the people who made the business work.</p></li>
+        <li class="pledge"><span class="pledge__num" aria-hidden="true">III</span><h3 class="pledge__name">Decisions follow the business</h3><p class="pledge__text">Not a fund calendar, and not a buyer further down the line.</p></li>
+        <li class="pledge"><span class="pledge__num" aria-hidden="true">IV</span><h3 class="pledge__name">Discretion throughout</h3><p class="pledge__text">Every conversation, and every number, kept confidential.</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ IV. APPROACH: a holding company, not a fund, set out row by row (moved here from the home page) ============ -->
+    <section class="approach paper" id="approach" data-folio="IV" data-folio-name="Approach">
+      <div class="runhead" aria-hidden="true"><span>Renaissance Capital Management</span><span>About</span><span class="runhead__folio">&sect; IV</span></div>
+      <h2 class="word-title" data-split>Approach.</h2>
+      <p class="approach__line" data-split>A holding company, <span class="tone">not a fund.</span> Here is what that changes.</p>
+      <div class="approach__table">
+        <table class="compare__table">
+          <thead>
+            <tr>
+              <th scope="col"><span class="visually-hidden">Question</span></th>
+              <th scope="col">A typical fund</th>
+              <th scope="col" class="compare__us">Renaissance</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">How long we own it</th>
+              <td><span class="strike">A fixed fund life, usually ending in a sale</span></td>
+              <td class="compare__us">For the long term, with no exit date</td>
+            </tr>
+            <tr>
+              <th scope="row">Who sets the timing</th>
+              <td><span class="strike">The fund&rsquo;s calendar</span></td>
+              <td class="compare__us">What&rsquo;s best for the business</td>
+            </tr>
+            <tr>
+              <th scope="row">After the close</th>
+              <td><span class="strike">A board seat and quarterly reviews</span></td>
+              <td class="compare__us">Partners who help with operations, finance and legal</td>
+            </tr>
+            <tr>
+              <th scope="row">Your team</th>
+              <td><span class="strike">Often reshaped for the next buyer</span></td>
+              <td class="compare__us">Kept, and backed</td>
+            </tr>
+            <tr>
+              <th scope="row">Your name and legacy</th>
+              <td><span class="strike">Can change hands again in a few years</span></td>
+              <td class="compare__us">Stays with an owner who means to keep it</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ V. THE PARTNERS: who brings the judgment; each portrait opens the partner panel ============ -->
+    <section class="partners-grid paper" id="partners" data-folio="V" data-folio-name="The Partners">
+      <div class="runhead" aria-hidden="true"><span>Renaissance Capital Management</span><span>About</span><span class="runhead__folio">&sect; V</span></div>
+      <h2 class="word-title" data-split>The partners.</h2>
+      <p class="partners-grid__lead">Our partners bring investment, operational and legal expertise to every relationship, providing sound and well-rounded judgment to the founders we advise.</p>
+      <ul class="portraits">
+        <li class="portrait" data-partner>
+          <button class="portrait__button" type="button" aria-haspopup="dialog" data-open data-photo="assets/team/allen.webp">
+            <span class="portrait__frame"><img class="portrait__img" src="assets/team/allen.webp" alt="" loading="lazy" width="770" height="990"></span>
+            <span class="portrait__name" data-name>Justin Allen</span>
+            <span class="portrait__role" data-role>Founder &amp; Managing Partner</span>
+          </button>
+          <div class="portrait__bio" data-bio hidden>
+            <p>Justin Allen is the Founder and Managing Partner of Renaissance, a holding company that partners with founders of exceptional businesses for long term value creation. He leads the firm's investment activity and serves on its Executive Committee.</p>
+            <p>Mr. Allen brings institutional investment experience, having served as an investment professional at Grain Management and SK Capital Partners where he focused on control buyout opportunities. Mr. Allen began his career at Bank of America, where he structured financings and advised clients on their prospective capital raises and acquisition execution. He received a B.A. in Economics from the College of William &amp; Mary.</p>
+          </div>
+        </li>
+        <li class="portrait" data-partner>
+          <button class="portrait__button" type="button" aria-haspopup="dialog" data-open data-photo="assets/team/edwards.webp">
+            <span class="portrait__frame"><img class="portrait__img" src="assets/team/edwards.webp" alt="" loading="lazy" width="770" height="990"></span>
+            <span class="portrait__name" data-name>Max Edwards</span>
+            <span class="portrait__role" data-role>Member</span>
+          </button>
+          <div class="portrait__bio" data-bio hidden>
+            <p>Max is a member of Renaissance Capital Management and has experience representing lenders and sponsors in financing transactions with respect to broadly syndicated loans, direct lending transactions and commercial lending transactions. He started his career at Milbank LLP where he mainly represented financing sources in sponsor-backed leveraged buyouts, subsequent amendments, out-of court restructurings, dividend recapitalizations and exit financings. Max currently works at Kirkland &amp; Ellis LLP where he represents financing sources, sponsors and their portfolio companies in a variety of debt transactions. Max graduated from Georgetown University in 2021. He graduated from Columbia Law School in 2024 where he was a member of the Columbia Law Review.</p>
+          </div>
+        </li>
+        <li class="portrait" data-partner>
+          <button class="portrait__button" type="button" aria-haspopup="dialog" data-open data-photo="assets/team/dozier.webp">
+            <span class="portrait__frame"><img class="portrait__img" src="assets/team/dozier.webp" alt="" loading="lazy" width="770" height="990"></span>
+            <span class="portrait__name" data-name>Tillman Dozier IV</span>
+            <span class="portrait__role" data-role>Member</span>
+          </button>
+          <div class="portrait__bio" data-bio hidden>
+            <p>Tillman Dozier IV is a member of Renaissance Capital Management, where he focuses on business development, marketing strategy, and commercial growth initiatives.</p>
+            <p>Mr. Dozier brings an entrepreneurial background spanning customer acquisition, marketing strategy, and emerging technologies. As a founder and operator, he has developed growth strategies, built commercial partnerships, and leveraged technology-driven solutions to improve business operations and accelerate revenue growth. His work emphasizes identifying commercial opportunities and translating strategic initiatives into measurable business outcomes. He received a B.A. in Political Science from Williams College.</p>
+          </div>
+        </li>
+        <li class="portrait" data-partner>
+          <button class="portrait__button" type="button" aria-haspopup="dialog" data-open data-photo="assets/team/amare.webp">
+            <span class="portrait__frame"><img class="portrait__img" src="assets/team/amare.webp" alt="" loading="lazy" width="770" height="990"></span>
+            <span class="portrait__name" data-name>Lonaoui Amare</span>
+            <span class="portrait__role" data-role>Member</span>
+          </button>
+          <div class="portrait__bio" data-bio hidden>
+            <p>Lonaoui Amare is a Member of Renaissance Capital Management, where he focuses on transaction execution, legal due diligence and deal structuring for the firm’s investments and partner companies.</p>
+            <p>Mr. Amare brings transactional legal experience from the Mergers and Acquisitions practice of Gibson, Dunn &amp; Crutcher LLP in New York. There, he has worked on buy-side and sell-side transactions for strategic acquirers, private equity sponsors and their portfolio companies, including public company mergers, private company acquisitions, cross-border share purchases and joint ventures across the real estate, consumer products, healthcare, life sciences and aviation sectors. Drawing on that background, Mr. Amare helps Renaissance evaluate and execute acquisitions, identify legal and structural risks early in diligence, and guide founders through negotiation, signing, closing and the governance and contractual matters that follow. Mr. Amare received a J.D. from Columbia Law School and a B.A. from Columbia College, Columbia University.</p>
+          </div>
+        </li>
+        <li class="portrait" data-partner>
+          <button class="portrait__button" type="button" aria-haspopup="dialog" data-open data-photo="assets/team/tortora.webp">
+            <span class="portrait__frame"><img class="portrait__img" src="assets/team/tortora.webp" alt="" loading="lazy" width="770" height="990"></span>
+            <span class="portrait__name" data-name>Jack Tortora</span>
+            <span class="portrait__role" data-role>Member</span>
+          </button>
+          <div class="portrait__bio" data-bio hidden>
+            <p>Mr. Tortora is a member of Renaissance Capital Management, where he focuses on investment underwriting, portfolio monitoring, and risk management.</p>
+            <p>Mr. Tortora brings institutional credit and financial analysis experience as a credit risk manager at RBC Capital Markets and former S&amp;P credit ratings analyst. He has origination experience across direct lending, leveraged buyouts, M&amp;A, project finance, and derivatives. He received a B.S. in Finance and Accounting from the University of Miami.</p>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ============ V. A WAY IN: one glass card over the film ============ -->
+    <section class="page-cta" data-folio="VI" data-folio-name="Get in touch">
+      <img class="section-bg" src="assets/cta-bg.webp" srcset="assets/cta-bg-960.webp 960w, assets/cta-bg.webp 1920w" sizes="100vw" alt="" width="1920" height="1320" loading="lazy">
+      <div class="page-cta__card frost">
+        <p class="page-cta__line" data-split>If you&rsquo;ve built something worth keeping, <span class="tone">we&rsquo;d be glad to talk.</span></p>
+        <a class="text-link text-link--light" href="index.html#contact">Start a conversation</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PARTNER FILE: a dossier on paper that slides in from the right, filled from the row you pick ============ -->
+  <dialog class="dossier" aria-labelledby="dossier-name" data-lenis-prevent>
+    <!-- the sheet is what slides; the dialog itself stays still (animating it would break its modal state) -->
+    <div class="dossier__sheet paper">
+      <div class="dossier__head">
+        <p class="dossier__kicker">Renaissance Capital Management</p>
+        <p class="dossier__count"></p>
+        <button class="dossier__close" type="button" aria-label="Close partner file">Close <span class="plus plus--x" aria-hidden="true"></span></button>
+      </div>
+      <div class="dossier__scroll">
+        <figure class="dossier__frame"><img class="dossier__photo" src="assets/team/allen.webp" alt=""></figure>
+        <p class="dossier__name" id="dossier-name"></p>
+        <p class="dossier__role"></p>
+        <div class="dossier__body"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ============ X. FOOTER: links and small print, then the name set huge and cut off by the bottom edge ============ -->
+  <footer class="footer" data-folio="VII" data-folio-name="Index">
+    <div class="footer__top">
+      <a class="footer__logo-link" href="index.html" aria-label="Home">
+        <svg class="logo footer__logo" viewBox="19.5 2 1363 725.5" role="img" aria-label="Renaissance Capital Management"><use href="assets/logo.svg?v=2#logo" /></svg>
+      </a>
+      <nav class="footer__col footer__col--nav" aria-label="Footer">
+        <p class="footer__title">Navigate</p>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="strategy.html">Strategy</a></li>
+          <li><a href="index.html#who">Who We Work With</a></li>
+          <li><a href="#approach">Our Approach</a></li>
+          <li><a href="index.html#partners">Partners</a></li>
+          <li><a href="index.html#criteria">Criteria</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col">
+        <p class="footer__title">Reach us</p>
+        <ul>
+          <li><a href="mailto:info@renaissancecapitalmanagement.com">info@renaissancecapitalmanagement.com</a></li>
+          <li>New York, NY 10018</li>
+          <li class="footer__tbd">LinkedIn: tbd</li>
+          <li><a href="disclosures.html">Disclosures</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Renaissance Capital Management</p>
+      <p class="footer__disclaimer">Information on this site is provided for general information only and should not be read as an offer to sell, or a request for an offer to buy, any security.</p>
+      <a class="footer__back" href="#top">Back to top &uarr;</a>
+    </div>
+    <p class="footer__word" aria-hidden="true">Renaissance</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="script.js?v=300"></script>
+</body>
+</html>

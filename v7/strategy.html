@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Strategy · Renaissance Capital Management</title>
+  <meta name="description" content="How Renaissance Capital Management invests: founders at the center, simple structures, hands-on help and long-term ownership with no exit date.">
+
+  <!-- Type from mood board 01: Baskervville (a free Baskerville) for headlines,
+       Helvetica Neue for everything else (built into Apple devices; Arial elsewhere) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@300,400,500&display=swap" rel="stylesheet">
+  <!-- tab icon and the card shown when the link is shared (iMessage, Slack, LinkedIn) -->
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <meta name="theme-color" content="#0a2436">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Renaissance Capital Management">
+  <meta property="og:description" content="Partners in the pursuit of excellence. A New York holding company with long-term capital and no exit in mind.">
+  <meta property="og:image" content="https://tmd2-lang.github.io/renaissance-preview/v7/assets/share-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css?v=300">
+  <!-- before anything draws: skip the opening for a return visit in this tab or for reduced motion,
+       and tell the stylesheet the motion script is coming (headlines wait to be split into lines) -->
+  <script>
+    (function () {
+      var calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var seen = false;
+      try { seen = sessionStorage.getItem("rcm-intro") === "1"; } catch (error) {}
+      if (calm || seen) document.documentElement.classList.add("no-intro");
+      if (!calm) document.documentElement.classList.add("js-motion");
+    })();
+  </script>
+
+</head>
+<body class="strategy-page">
+
+  <!-- ============ NAV: same as the other pages; links reach this page's sections, or the rest of the site ============ -->
+  <nav class="nav" aria-label="Main">
+    <a class="nav__logo" href="index.html" aria-label="Renaissance Capital Management home">
+      <svg class="logo" viewBox="19.5 2 1363 725.5" aria-hidden="true"><use href="assets/logo.svg?v=2#logo" /></svg>
+    </a>
+
+    <p class="nav__folio" aria-hidden="true"><span class="nav__folio-num">&sect; I</span><span class="nav__folio-of">of V</span><span class="nav__folio-name">Overview</span></p>
+
+    <div class="topnav">
+      <a class="topnav__link" href="index.html">Home</a>
+      <a class="topnav__link" href="about.html">About</a>
+      <a class="topnav__link" href="#overview">Overview</a>
+      <a class="topnav__link" href="#pillars">How We Work</a>
+      <a class="topnav__link" href="#profile">Profile</a>
+      <a class="topnav__link topnav__link--contact" href="index.html#contact">Contact</a>
+      <button class="topnav__menu" type="button" aria-expanded="false" aria-controls="menu"><span class="topnav__menu-wide">Index</span><span class="topnav__menu-narrow">Menu</span></button>
+    </div>
+  </nav>
+
+  <!-- ============ MENU: this page's contents, then the way back to the rest of the site ============ -->
+  <div class="menu paper" id="menu" aria-hidden="true" data-lenis-prevent>
+    <div class="menu__head">
+      <p class="menu__kicker">Renaissance Capital Management</p>
+      <p class="menu__label">Contents &middot; Strategy</p>
+      <button class="menu__close" type="button" aria-label="Close menu">Close <span class="plus plus--x" aria-hidden="true"></span></button>
+    </div>
+    <div class="menu__body">
+      <nav aria-label="Contents">
+        <ol class="toc">
+          <li><a class="toc__row" href="#overview" data-preview="assets/letter-r-600.webp"><span class="toc__num">&sect; I</span><span class="toc__title">Overview</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">Founders at the center</span></a></li>
+          <li><a class="toc__row" href="#pillars" data-preview="assets/deals/deal-2.webp"><span class="toc__num">&sect; II</span><span class="toc__title">How We Work</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">Four commitments</span></a></li>
+          <li><a class="toc__row" href="#profile" data-preview="assets/deals/deal-4.webp"><span class="toc__num">&sect; III</span><span class="toc__title">Investment Profile</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">What we look for</span></a></li>
+          <li><a class="toc__row" href="index.html" data-preview="assets/cta-bg-960.webp"><span class="toc__num">Home</span><span class="toc__title">Home</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">Back to the home page</span></a></li>
+          <li><a class="toc__row" href="about.html" data-preview="assets/stats-bg-1280.webp"><span class="toc__num">&rarr;</span><span class="toc__title">About</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">Overview, philosophy and stewardship</span></a></li>
+          <li><a class="toc__row" href="index.html#contact" data-preview="assets/deals/deal-1.webp"><span class="toc__num">&rarr;</span><span class="toc__title">Contact</span><span class="toc__leader" aria-hidden="true"></span><span class="toc__note">Start a conversation</span></a></li>
+        </ol>
+      </nav>
+      <figure class="menu__preview" aria-hidden="true">
+        <img class="menu__preview-img" src="assets/letter-r-600.webp" alt="">
+        <figcaption class="menu__preview-cap">&sect; I &middot; Overview</figcaption>
+      </figure>
+    </div>
+    <div class="menu__foot">
+      <p>New York, NY 10018</p>
+      <p><a class="pen" href="mailto:info@renaissancecapitalmanagement.com">info@renaissancecapitalmanagement.com</a></p>
+      <p>LinkedIn: tbd</p>
+    </div>
+  </div>
+
+  <main>
+    <!-- ============ TOP: a dark band over a film still, the page's name and one line ============ -->
+    <section class="page-hero" id="top">
+      <img class="section-bg" src="assets/stats-bg.webp" srcset="assets/stats-bg-1280.webp 1280w, assets/stats-bg.webp 2560w" sizes="100vw" alt="" width="2560" height="1440">
+      <div class="page-hero__inner">
+        <p class="eyebrow eyebrow--light">Strategy</p>
+        <h1 class="page-hero__title" data-split data-hero-title>Capital with <span class="tone">a long view.</span></h1>
+        <p class="page-hero__sub frost" data-hero-side>We invest in founder-built businesses and hold them for the long term, with no fund clock and no exit date.</p>
+      </div>
+    </section>
+
+    <!-- ============ I. OVERVIEW: the firm's own words on who it serves ============ -->
+    <section class="overview paper" id="overview" data-folio="I" data-folio-name="Overview">
+      <div class="runhead" aria-hidden="true"><span>Renaissance Capital Management</span><span>Strategy</span><span class="runhead__folio">&sect; I</span></div>
+      <h2 class="word-title" data-split>Strategy.</h2>
+      <div class="overview__text">
+        <p class="overview__lead">We put founders and business owners at the center of everything we do.</p>
+        <p>By understanding your vision, goals and challenges, we shape capital around your ambitions and position the business for lasting success.</p>
+      </div>
+    </section>
+
+    <!-- ============ II. HOW WE WORK: four commitments, one film still each (condensed from the firm's own four paragraphs) ============ -->
+    <section class="pillars-section paper" id="pillars" data-folio="II" data-folio-name="How We Work">
+      <div class="runhead" aria-hidden="true"><span>Renaissance Capital Management</span><span>Strategy</span><span class="runhead__folio">&sect; II</span></div>
+      <div class="section-intro">
+        <p class="eyebrow">How we work</p>
+        <h2 class="section-title" data-split>Four commitments, <span class="tone">every time.</span></h2>
+      </div>
+      <ol class="pillars">
+        <li class="pillar">
+          <div class="pillar__frame">
+            <img class="pillar__img" src="assets/deals/deal-1.webp" alt="" loading="lazy" width="886" height="1186">
+            <span class="pillar__num" aria-hidden="true">01</span>
+          </div>
+          <h3 class="pillar__name">Founders at the center</h3>
+          <p class="pillar__text">Your vision, goals and challenges shape the capital, not the other way round.</p>
+        </li>
+        <li class="pillar">
+          <div class="pillar__frame">
+            <img class="pillar__img" src="assets/deals/deal-2.webp" alt="" loading="lazy" width="886" height="1186">
+            <span class="pillar__num" aria-hidden="true">02</span>
+          </div>
+          <h3 class="pillar__name">Simple by design</h3>
+          <p class="pillar__text">Thoughtful structuring and efficient execution. Capital shouldn&rsquo;t be complicated.</p>
+        </li>
+        <li class="pillar">
+          <div class="pillar__frame">
+            <img class="pillar__img" src="assets/deals/deal-3.webp" alt="" loading="lazy" width="886" height="1186">
+            <span class="pillar__num" aria-hidden="true">03</span>
+          </div>
+          <h3 class="pillar__name">Beyond capital</h3>
+          <p class="pillar__text">Hands-on help to find opportunities and improve how the business runs.</p>
+        </li>
+        <li class="pillar">
+          <div class="pillar__frame">
+            <img class="pillar__img" src="assets/deals/deal-5.webp" alt="" loading="lazy" width="886" height="1186">
+            <span class="pillar__num" aria-hidden="true">04</span>
+          </div>
+          <h3 class="pillar__name">A long view</h3>
+          <p class="pillar__text">Capital that strengthens the business for years, not short-term financing.</p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ III. INVESTMENT PROFILE: what we look for (placeholders until the partners set them) and what never changes ============ -->
+    <!-- DRAFT: sectors, size, geography and transaction types are for the partners to fill in -->
+    <section class="profile" id="profile" data-folio="III" data-folio-name="Investment Profile">
+      <div class="runhead runhead--light" aria-hidden="true"><span>Renaissance Capital Management</span><span>Strategy</span><span class="runhead__folio">&sect; III</span></div>
+      <div class="section-intro">
+        <p class="eyebrow eyebrow--light">Investment profile</p>
+        <h2 class="section-title" data-split>What we look for, <span class="tone">and what stays the same.</span></h2>
+      </div>
+      <div class="profile__grid">
+        <div class="profile__box frost">
+          <p class="profile__label">What we look for</p>
+          <dl class="profile__rows">
+            <div class="profile__row"><dt>Sectors of focus</dt><dd><span class="stamp stamp--light">tbd</span></dd></div>
+            <div class="profile__row"><dt>Business size</dt><dd><span class="stamp stamp--light">tbd</span></dd></div>
+            <div class="profile__row"><dt>Geography</dt><dd><span class="stamp stamp--light">tbd</span></dd></div>
+            <div class="profile__row"><dt>Transaction type</dt><dd><span class="stamp stamp--light">tbd</span></dd></div>
+          </dl>
+        </div>
+        <div class="profile__box frost">
+          <p class="profile__label">Every investment</p>
+          <ul class="profile__list">
+            <li>Long-term ownership, with no exit date</li>
+            <li>Founders kept at the center</li>
+            <li>A clear, confidential process</li>
+            <li>Partners who help after the close</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ IV. A WAY IN: one glass card over the film ============ -->
+    <section class="page-cta" data-folio="IV" data-folio-name="Get in touch">
+      <img class="section-bg" src="assets/cta-bg.webp" srcset="assets/cta-bg-960.webp 960w, assets/cta-bg.webp 1920w" sizes="100vw" alt="" width="1920" height="1320" loading="lazy">
+      <div class="page-cta__card frost">
+        <p class="page-cta__line" data-split>Have a business that fits? <span class="tone">Let&rsquo;s talk.</span></p>
+        <a class="text-link text-link--light" href="index.html#contact">Start a conversation</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ PARTNER FILE: a dossier on paper that slides in from the right, filled from the row you pick ============ -->
+  <dialog class="dossier" aria-labelledby="dossier-name" data-lenis-prevent>
+    <!-- the sheet is what slides; the dialog itself stays still (animating it would break its modal state) -->
+    <div class="dossier__sheet paper">
+      <div class="dossier__head">
+        <p class="dossier__kicker">Renaissance Capital Management</p>
+        <p class="dossier__count"></p>
+        <button class="dossier__close" type="button" aria-label="Close partner file">Close <span class="plus plus--x" aria-hidden="true"></span></button>
+      </div>
+      <div class="dossier__scroll">
+        <figure class="dossier__frame"><img class="dossier__photo" src="assets/team/allen.webp" alt=""></figure>
+        <p class="dossier__name" id="dossier-name"></p>
+        <p class="dossier__role"></p>
+        <div class="dossier__body"></div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ============ X. FOOTER: links and small print, then the name set huge and cut off by the bottom edge ============ -->
+  <footer class="footer" data-folio="V" data-folio-name="Index">
+    <div class="footer__top">
+      <a class="footer__logo-link" href="index.html" aria-label="Home">
+        <svg class="logo footer__logo" viewBox="19.5 2 1363 725.5" role="img" aria-label="Renaissance Capital Management"><use href="assets/logo.svg?v=2#logo" /></svg>
+      </a>
+      <nav class="footer__col footer__col--nav" aria-label="Footer">
+        <p class="footer__title">Navigate</p>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="strategy.html">Strategy</a></li>
+          <li><a href="index.html#who">Who We Work With</a></li>
+          <li><a href="about.html#approach">Our Approach</a></li>
+          <li><a href="index.html#partners">Partners</a></li>
+          <li><a href="index.html#criteria">Criteria</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="footer__col">
+        <p class="footer__title">Reach us</p>
+        <ul>
+          <li><a href="mailto:info@renaissancecapitalmanagement.com">info@renaissancecapitalmanagement.com</a></li>
+          <li>New York, NY 10018</li>
+          <li class="footer__tbd">LinkedIn: tbd</li>
+          <li><a href="disclosures.html">Disclosures</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>&copy; 2026 Renaissance Capital Management</p>
+      <p class="footer__disclaimer">Information on this site is provided for general information only and should not be read as an offer to sell, or a request for an offer to buy, any security.</p>
+      <a class="footer__back" href="#top">Back to top &uarr;</a>
+    </div>
+    <p class="footer__word" aria-hidden="true">Renaissance</p>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+  <script src="script.js?v=300"></script>
+</body>
+</html>
